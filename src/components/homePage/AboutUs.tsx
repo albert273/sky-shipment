@@ -87,7 +87,7 @@ export default function AboutUs() {
           {/* Text */}
           <Stack gap={4}>
             <Typography>
-              Freyt is transport and logistics company specializing in seamless
+              Sky Shipment is transport and logistics company specializing in seamless
               global supply chain solutions across sea, air, road, and rail. With
               decades of experience in the industry, we have built a reputation
               for reliability, efficiency, and innovation. Whether it’s moving

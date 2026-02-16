@@ -19,7 +19,7 @@ export default function Info() {
           <Typography
             sx={{ fontSize: "3rem", fontWeight: "bold", marginBottom: "10px" }}
           >
-            45 Years
+            15 Years
           </Typography>
           <Typography
             sx={{ fontWeight: "bold", marginBottom: "5px", fontSize: ".7rem" }}
@@ -27,7 +27,7 @@ export default function Info() {
             YEARS IN BUSINESS
           </Typography>
           <Typography sx={{ fontSize: ".6rem" }}>
-            45 years of trusted expertise in delivering seamless <br />
+            15 years of trusted expertise in delivering seamless <br />
             logistics solutions worldwide.
           </Typography>
         </Stack>
@@ -36,7 +36,7 @@ export default function Info() {
           <Typography
             sx={{ fontSize: "3rem", fontWeight: "bold", marginBottom: "10px" }}
           >
-            1 million
+            200K
           </Typography>
           <Typography
             sx={{ fontWeight: "bold", marginBottom: "5px", fontSize: ".7rem" }}
@@ -53,7 +53,7 @@ export default function Info() {
           <Typography
             sx={{ fontSize: "3rem", fontWeight: "bold", marginBottom: "10px" }}
           >
-            360k
+            100k
           </Typography>
           <Typography
             sx={{ fontWeight: "bold", marginBottom: "5px", fontSize: ".7rem" }}

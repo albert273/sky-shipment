@@ -89,7 +89,7 @@ export default function Navbar1() {
           </Menu>
           <Stack direction="row" alignItems="center" gap={1}>
             <PhoneInTalkIcon sx={{ color: "#0c1239e6", fontSize: "1.4rem" }} />
-            <Typography>Phone **********</Typography>
+            <Typography>Phone: 01066393297</Typography>
           </Stack>
 
           <Stack direction="row" alignItems="center" gap={1}>
@@ -99,7 +99,7 @@ export default function Navbar1() {
 
           <Stack direction="row" alignItems="center" gap={1}>
             <LocationPinIcon sx={{ color: "#0c1239e6", fontSize: "1.4rem" }} />
-            <Typography>4 sunrise building El SEfarat district nasr city </Typography>
+            <Typography>4 sunrise building El SEfarat district nasr city, cairo, Egypt </Typography>
           </Stack>
         </Stack>
 

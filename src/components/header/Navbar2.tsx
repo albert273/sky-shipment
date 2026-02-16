@@ -77,7 +77,7 @@ export default function Navbar2() {
           sx={{ display: { xs: "none", md: "flex" } }}
         >
           <Typography sx={{ fontSize: ".8rem" }}>
-            <strong>Call Us:</strong> 212-345-6798
+            <strong>Call Us:</strong> 01099731031
           </Typography>
           <Link href={"/quote"}>
             <Button
